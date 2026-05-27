@@ -14,13 +14,14 @@ Each file is simple, clean, and made to understand basic coding logic 💻✨
 ```bash
 python-practice/
 │
-├── 01_age_checker.py
-├── 02_even_odd.py
-├── 03_positive_negative_zero.py
-├── 04_count_1_to_n.py
-├── 05_even_numbers.py
-├── 06_sum_1_to_n.py
-├── 07_while_true_menu.py
+├── 01-age-checker.py
+├── 02-even-odd.py
+├── 03-positive-negative-zero.py
+├── 04-count-1_to-n.py
+├── 05-even-numbers.py
+├── 06-sum-1-to-n.py
+├── 07-while_true_menu.py
+├── 08-shopping-list.py
 │
 │
 ├── README.md
